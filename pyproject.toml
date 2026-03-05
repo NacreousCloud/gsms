@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-mult-session"
+version = "0.1.0"
+description = "CLI tool for managing multiple GitHub accounts via SSH keys or PAT tokens"
+requires-python = ">=3.9"
+dependencies = [
+    "click>=8.0",
+]
+
+[project.scripts]
+gsms = "gms.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["gms*"]
